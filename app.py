@@ -63,11 +63,6 @@ df = df.merge(
     calendar_df[["Date"] + EVENT_COLUMNS], on="Date", how="left", validate="many_to_one"
 )
 
-# Check that every historical record has calendar information
-if df[EVENT_COLUMNS].isna().any().any():
-    st.error("Some historical records are missing calendar features.")
-else:
-    st.success("Historical calendar features connected successfully.")
 
 
 # Generate future UAE retail calendar for forecasting
