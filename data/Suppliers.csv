@@ -1,0 +1,5 @@
+Supplier_ID,Supplier,On_Time_Rate,Lead_Time_Days,Typical_Delay_Days
+SUP01,FreshCo,0.86,5,2
+SUP02,DairyFresh,0.91,3,1
+SUP03,GreenFarm,0.83,4,2
+SUP04,NatureFoods,0.88,5,2

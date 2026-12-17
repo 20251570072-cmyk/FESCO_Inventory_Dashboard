@@ -1,0 +1,71 @@
+Branch_ID,Branch_Name,Emirate,Product_ID,Product,Category,Average_Daily_Sales,Latest_Closing_Stock,Recent_Lost_Sales,Recent_Waste,Lead_Time_Days,Minimum_Order_Qty,Unit_Cost_AED,Reorder_Point_Units,Suggested_Order_Units,Suggested_Order_Cost_AED
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR001,Apples,Fresh Produce,7.928571428571429,27,0,31,3,2,2.4,29,2,4.8
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR002,Bananas,Fresh Produce,10.178571428571429,6,16,33,3,2,1.8,36,30,54.0
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR003,Lettuce,Fresh Produce,5.785714285714286,0,121,71,2,1,1.2,17,17,20.4
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR004,Tomatoes,Fresh Produce,12.928571428571429,58,31,46,3,2,1.6,44,0,0.0
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR005,Milk,Dairy,13.428571428571429,37,11,57,3,2,2.5,46,10,25.0
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR006,Yoghurt,Dairy,13.142857142857142,14,0,46,3,2,1.8,45,32,57.6
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR007,Cheese,Dairy,5.285714285714286,24,0,24,4,3,5.5,27,3,16.5
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR008,Rice,Essential Groceries,7.214285714285714,33,0,19,5,8,3.2,42,16,51.2
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR009,Flour,Essential Groceries,7.107142857142857,22,0,3,5,6,1.8,41,24,43.2
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR010,Sugar,Essential Groceries,5.392857142857143,7,0,4,5,5,2.2,32,25,55.0
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR011,Cooking Oil,Essential Groceries,4.321428571428571,24,4,6,5,4,6.0,27,4,24.0
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR012,Dates,Seasonal Groceries,4.357142857142857,19,0,7,5,3,5.0,27,9,45.0
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR013,Frozen Iftar Snacks,Seasonal Groceries,5.785714285714286,11,1,4,5,3,8.0,34,24,192.0
+AJM-01,FESCO Supermarket - Jurf Industrial Area 2,Ajman,PR014,Juice,Seasonal Groceries,10.75,10,0,15,3,3,2.2,38,30,66.0
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR001,Apples,Fresh Produce,6.464285714285714,18,72,19,3,2,2.4,25,8,19.2
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR002,Bananas,Fresh Produce,8.714285714285714,25,60,37,3,2,1.8,32,8,14.4
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR003,Lettuce,Fresh Produce,4.75,0,99,71,2,1,1.2,15,15,18.0
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR004,Tomatoes,Fresh Produce,10.892857142857142,11,51,32,3,2,1.6,38,28,44.8
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR005,Milk,Dairy,11.678571428571429,79,1,55,3,2,2.5,41,0,0.0
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR006,Yoghurt,Dairy,10.607142857142858,35,0,38,3,2,1.8,37,2,3.6
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR007,Cheese,Dairy,5.142857142857143,19,0,27,4,3,5.5,26,9,49.5
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR008,Rice,Essential Groceries,6.5,34,5,13,5,8,3.2,38,8,25.6
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR009,Flour,Essential Groceries,5.714285714285714,5,4,8,5,6,1.8,34,30,54.0
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR010,Sugar,Essential Groceries,5.25,32,0,5,5,5,2.2,32,0,0.0
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR011,Cooking Oil,Essential Groceries,3.7142857142857144,5,11,3,5,4,6.0,24,20,120.0
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR012,Dates,Seasonal Groceries,3.8214285714285716,9,2,10,5,3,5.0,25,18,90.0
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR013,Frozen Iftar Snacks,Seasonal Groceries,5.0,2,1,6,5,3,8.0,30,30,240.0
+AJM-02,FESCO Supermarket Br-1 - Jurf Industrial Area 3,Ajman,PR014,Juice,Seasonal Groceries,9.535714285714286,31,0,9,3,3,2.2,34,3,6.6
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR001,Apples,Fresh Produce,5.892857142857143,5,7,27,3,2,2.4,23,18,43.2
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR002,Bananas,Fresh Produce,9.071428571428571,0,15,17,3,2,1.8,33,34,61.2
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR003,Lettuce,Fresh Produce,5.035714285714286,0,81,65,2,1,1.2,16,16,19.2
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR004,Tomatoes,Fresh Produce,9.321428571428571,17,60,24,3,2,1.6,33,16,25.6
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR005,Milk,Dairy,10.964285714285714,76,0,50,3,2,2.5,38,0,0.0
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR006,Yoghurt,Dairy,9.035714285714286,59,0,38,3,2,1.8,33,0,0.0
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR007,Cheese,Dairy,4.428571428571429,7,0,25,4,3,5.5,23,18,99.0
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR008,Rice,Essential Groceries,5.5,17,0,12,5,8,3.2,33,16,51.2
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR009,Flour,Essential Groceries,4.535714285714286,1,0,6,5,6,1.8,28,30,54.0
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR010,Sugar,Essential Groceries,3.9642857142857144,24,0,6,5,5,2.2,25,5,11.0
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR011,Cooking Oil,Essential Groceries,3.8214285714285716,10,11,1,5,4,6.0,25,16,96.0
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR012,Dates,Seasonal Groceries,2.7857142857142856,21,0,10,5,3,5.0,19,0,0.0
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR013,Frozen Iftar Snacks,Seasonal Groceries,4.0,10,0,10,5,3,8.0,25,15,120.0
+RAK-01,Al Ahlam Supermarket,Ras Al Khaimah,PR014,Juice,Seasonal Groceries,9.142857142857142,17,0,12,3,3,2.2,33,18,39.6
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR001,Apples,Fresh Produce,7.214285714285714,0,30,23,3,2,2.4,27,28,67.2
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR002,Bananas,Fresh Produce,12.892857142857142,0,28,36,3,2,1.8,44,44,79.2
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR003,Lettuce,Fresh Produce,6.142857142857143,40,105,84,2,1,1.2,18,0,0.0
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR004,Tomatoes,Fresh Produce,12.75,33,39,45,3,2,1.6,44,12,19.2
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR005,Milk,Dairy,15.857142857142858,42,0,70,3,2,2.5,53,12,30.0
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR006,Yoghurt,Dairy,12.428571428571429,6,28,43,3,2,1.8,43,38,68.4
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR007,Cheese,Dairy,5.357142857142857,27,0,22,4,3,5.5,27,0,0.0
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR008,Rice,Essential Groceries,7.25,48,6,13,5,8,3.2,42,0,0.0
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR009,Flour,Essential Groceries,5.857142857142857,19,5,14,5,6,1.8,35,18,32.4
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR010,Sugar,Essential Groceries,5.214285714285714,32,0,11,5,5,2.2,32,0,0.0
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR011,Cooking Oil,Essential Groceries,3.2857142857142856,42,4,12,5,4,6.0,22,0,0.0
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR012,Dates,Seasonal Groceries,4.25,13,0,8,5,3,5.0,27,15,75.0
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR013,Frozen Iftar Snacks,Seasonal Groceries,5.571428571428571,23,10,4,5,3,8.0,33,12,96.0
+SHJ-01,FESCO Supermarket - Hay Al Sharq,Sharjah,PR014,Juice,Seasonal Groceries,10.928571428571429,9,0,20,3,3,2.2,38,30,66.0
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR001,Apples,Fresh Produce,4.928571428571429,0,13,17,3,2,2.4,20,20,48.0
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR002,Bananas,Fresh Produce,7.75,8,27,22,3,2,1.8,29,22,39.6
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR003,Lettuce,Fresh Produce,4.071428571428571,0,77,58,2,1,1.2,14,14,16.8
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR004,Tomatoes,Fresh Produce,10.178571428571429,2,11,29,3,2,1.6,36,34,54.4
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR005,Milk,Dairy,10.607142857142858,56,0,41,3,2,2.5,37,0,0.0
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR006,Yoghurt,Dairy,8.5,35,1,36,3,2,1.8,31,0,0.0
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR007,Cheese,Dairy,3.5357142857142856,18,0,21,4,3,5.5,20,3,16.5
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR008,Rice,Essential Groceries,4.642857142857143,33,0,12,5,8,3.2,29,0,0.0
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR009,Flour,Essential Groceries,4.642857142857143,13,2,11,5,6,1.8,29,18,32.4
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR010,Sugar,Essential Groceries,4.142857142857143,3,0,7,5,5,2.2,26,25,55.0
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR011,Cooking Oil,Essential Groceries,3.1785714285714284,12,3,4,5,4,6.0,21,12,72.0
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR012,Dates,Seasonal Groceries,2.7857142857142856,9,0,11,5,3,5.0,19,12,60.0
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR013,Frozen Iftar Snacks,Seasonal Groceries,3.7142857142857144,30,21,6,5,3,8.0,24,0,0.0
+UAQ-01,Ahlam Al Madina Supermarket - Umm Al Thuoob,Umm Al Quwain,PR014,Juice,Seasonal Groceries,7.535714285714286,36,14,9,3,3,2.2,28,0,0.0

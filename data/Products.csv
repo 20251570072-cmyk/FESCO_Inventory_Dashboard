@@ -1,0 +1,15 @@
+Product_ID,Product,Category,Base_Daily_Demand,Unit_Cost_AED,Selling_Price_AED,Shelf_Life_Days,Lead_Time_Days,Minimum_Order_Qty,Target_Stock_Units,Supplier_ID
+PR001,Apples,Fresh Produce,8,2.4,4.0,21,3,2,18,SUP03
+PR002,Bananas,Fresh Produce,11,1.8,3.0,7,3,2,20,SUP03
+PR003,Lettuce,Fresh Produce,9,1.2,2.2,5,2,1,12,SUP03
+PR004,Tomatoes,Fresh Produce,13,1.6,2.8,7,3,2,20,SUP03
+PR005,Milk,Dairy,14,2.5,4.0,10,3,2,24,SUP02
+PR006,Yoghurt,Dairy,12,1.8,3.0,14,3,2,24,SUP02
+PR007,Cheese,Dairy,5,5.5,8.5,45,4,3,30,SUP02
+PR008,Rice,Essential Groceries,7,3.2,5.0,365,5,8,90,SUP01
+PR009,Flour,Essential Groceries,6,1.8,3.0,180,5,6,70,SUP01
+PR010,Sugar,Essential Groceries,5,2.2,3.5,365,5,5,65,SUP01
+PR011,Cooking Oil,Essential Groceries,4,6.0,9.0,365,5,4,55,SUP01
+PR012,Dates,Seasonal Groceries,4,5.0,8.0,180,5,3,35,SUP04
+PR013,Frozen Iftar Snacks,Seasonal Groceries,5,8.0,12.0,180,5,3,40,SUP04
+PR014,Juice,Seasonal Groceries,10,2.2,3.8,90,3,3,45,SUP02
