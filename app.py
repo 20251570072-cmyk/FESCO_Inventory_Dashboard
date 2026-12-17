@@ -504,7 +504,7 @@ with st.sidebar:
     st.caption("SYSTEM STATUS")
     st.success("Dashboard interface active")
 
-    st.caption("Academic project · Simulated data")
+    
 
 # ==========================================
 # HEADER
@@ -528,7 +528,6 @@ with header_col2:
     st.markdown(
         '<div style="text-align:right; padding-top:15px;">'
         '<span class="project-label">'
-        "ACADEMIC PROJECT · SIMULATED DATA"
         "</span></div>",
         unsafe_allow_html=True,
     )
